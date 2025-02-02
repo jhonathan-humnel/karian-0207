@@ -9,15 +9,15 @@ with open("requirements.txt", "r", encoding="utf-8") as fh:
 setup(
     name="sparrow-parse",
     version="1.5.1",
-    author="Andrej Baranovskij",
-    author_email="andrejus.baranovskis@gmail.com",
+    author="Sparrow Contributors",
+    author_email="contact@sparrow-project.org",
     description="Sparrow Parse is a Python package (part of Sparrow) for parsing and extracting information from documents.",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/katanaml/sparrow/tree/main/sparrow-data/parse",
+    url="https://github.com/[organization]/sparrow/tree/main/sparrow-data/parse",
     project_urls={
-        "Homepage": "https://github.com/katanaml/sparrow/tree/main/sparrow-data/parse",
-        "Repository": "https://github.com/katanaml/sparrow",
+        "Homepage": "https://github.com/[organization]/sparrow/tree/main/sparrow-data/parse",
+        "Repository": "https://github.com/[organization]/sparrow",
     },
     classifiers=[
         "Operating System :: OS Independent",

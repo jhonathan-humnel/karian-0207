@@ -385,7 +385,7 @@ def run_inference(file_filepath, query, key, table_extraction, validation_off, f
             if not db_pool.verify_key(key):
                 gr.Warning("Invalid Sparrow Key. Please check your key or leave empty for limited usage.")
                 return {
-                    "message": "Invalid Sparrow Key. Please obtain a valid Sparrow Key by emailing abaranovskis@redsamuraiconsulting.com."
+                    "message": "Invalid Sparrow Key. Please obtain a valid Sparrow Key by emailing contact@sparrow-project.org."
                 }, None
 
             # Key is valid, now check PDF page limit (10 pages)
@@ -403,7 +403,7 @@ def run_inference(file_filepath, query, key, table_extraction, validation_off, f
                             if os.path.exists(file_filepath):
                                 os.remove(file_filepath)
                             return {
-                                "message": f"PDFs are limited to maximum 10 pages even with a valid Sparrow Key. This document has {num_pages} pages. For larger documents, please contact us at abaranovskis@redsamuraiconsulting.com."
+                                "message": f"PDFs are limited to maximum 10 pages even with a valid Sparrow Key. This document has {num_pages} pages. For larger documents, please contact us at contact@sparrow-project.org."
                             }, None
                 except Exception as e:
                     print(f"Error checking PDF page count: {str(e)}")
@@ -415,7 +415,7 @@ def run_inference(file_filepath, query, key, table_extraction, validation_off, f
             if key is None:
                 gr.Warning("Rate limit exceeded or no available keys.")
                 return {
-                    "message": "Please obtain a Sparrow Key by emailing abaranovskis@redsamuraiconsulting.com. We offer professional consulting and implementation services for local document processing with Sparrow, tailored to your organization's needs."
+                    "message": "Please obtain a Sparrow Key by emailing contact@sparrow-project.org. We offer professional consulting and implementation services for local document processing with Sparrow, tailored to your organization's needs."
                 }, None
 
             # If we got here, we successfully obtained a key from the database
@@ -434,7 +434,7 @@ def run_inference(file_filepath, query, key, table_extraction, validation_off, f
                             if os.path.exists(file_filepath):
                                 os.remove(file_filepath)
                             return {
-                                "message": f"Free tier can only process PDFs with maximum 3 pages. This document has {num_pages} pages. For larger documents, please obtain a Sparrow Key by emailing abaranovskis@redsamuraiconsulting.com."
+                                "message": f"Free tier can only process PDFs with maximum 3 pages. This document has {num_pages} pages. For larger documents, please obtain a Sparrow Key by emailing contact@sparrow-project.org."
                             }, None
                 except Exception as e:
                     print(f"Error checking PDF page count: {str(e)}")
@@ -1046,7 +1046,7 @@ with gr.Blocks() as demo:
                             <div>
                                 <p style="margin: 0; font-weight: 600; font-size: 16px; color: var(--primary-500);">Free Tier Available</p>
                                 <p style="margin: 5px 0 0 0;">• You can use Sparrow without entering a key for limited usage (30 calls per 6 hours, max 3-page documents).</p>
-                                <p style="margin: 5px 0 0 0;">• For unlimited usage, <a href="mailto:abaranovskis@redsamuraiconsulting.com" style="color: var(--primary-500); text-decoration: underline; font-weight: 500;">contact us</a> about our professional consulting and implementation services for local document processing solutions.</p>
+                                <p style="margin: 5px 0 0 0;">• For unlimited usage, <a href="mailto:contact@sparrow-project.org" style="color: var(--primary-500); text-decoration: underline; font-weight: 500;">contact us</a> about our professional consulting and implementation services for local document processing solutions.</p>
                             </div>
                         </div>
                     </div>
@@ -1377,7 +1377,7 @@ with gr.Blocks() as demo:
             </div>
             <div style="text-align: center; margin-top: 1rem;">
                 <span style="font-size: 13px; color: #6b7280;">
-                    Visit <a href="https://katanaml.io/" target="_blank" style="color: #2c5282; text-decoration: none; font-weight: 600;">Katana ML</a> • <a href="https://github.com/katanaml/sparrow" target="_blank" style="color: #2c5282; text-decoration: none; font-weight: 600;">Sparrow</a> GitHub &nbsp; Version {version}
+                    Visit <a href="https://github.com/[organization]/sparrow" target="_blank" style="color: #2c5282; text-decoration: none; font-weight: 600;">Sparrow</a> GitHub &nbsp; Version {version}
                 </span>
             </div>
         </div>

@@ -4,7 +4,7 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
-Optical Character Recognition (OCR) and text extraction from documents and images. Part of the [Sparrow](https://github.com/katanaml/sparrow) ecosystem for intelligent document processing.
+Optical Character Recognition (OCR) and text extraction from documents and images. Part of the [Sparrow](https://github.com/[organization]/sparrow) ecosystem for intelligent document processing.
 
 ## ✨ Features
 
@@ -142,7 +142,7 @@ response = requests.post(
 
 ```bash
 # Clone repository
-git clone https://github.com/katanaml/sparrow.git
+git clone https://github.com/[organization]/sparrow.git
 cd sparrow/sparrow-data/ocr
 
 # Create virtual environment
@@ -381,25 +381,24 @@ def structure_extraction(ocr_result):
 
 ## 🤝 Contributing
 
-We welcome contributions! Please see our [Contributing Guidelines](https://github.com/katanaml/sparrow/blob/main/CONTRIBUTING.md) for details.
+We welcome contributions! Please see our [Contributing Guidelines](https://github.com/[organization]/sparrow/blob/main/CONTRIBUTING.md) for details.
 
 ## 📞 Support
 
-- 📖 [Documentation](https://github.com/katanaml/sparrow)
-- 🐛 [Issue Tracker](https://github.com/katanaml/sparrow/issues)
-- 💼 [Professional Services](mailto:abaranovskis@redsamuraiconsulting.com)
+- 📖 [Documentation](https://github.com/[organization]/sparrow)
+- 🐛 [Issue Tracker](https://github.com/[organization]/sparrow/issues)
+- 💼 [Professional Services](mailto:contact@sparrow-project.org)
 
 ## 📜 License
 
-Licensed under the GPL 3.0. Copyright 2020-2025 Katana ML, Andrej Baranovskij.
+Licensed under the GPL 3.0. Copyright 2020-2025 Sparrow Project Contributors.
 
-**Commercial Licensing:** Free for organizations with revenue under $5M USD annually. [Contact us](mailto:abaranovskis@redsamuraiconsulting.com) for commercial licensing options.
+**Commercial Licensing:** Free for organizations with revenue under $5M USD annually. [Contact us](mailto:contact@sparrow-project.org) for commercial licensing options.
 
 ## 👥 Authors
 
-- **[Katana ML](https://katanaml.io)**
-- **[Andrej Baranovskij](https://github.com/abaranovskis-redsamurai)**
+- **Sparrow Project Contributors**
 
 ---
 
-⭐ **Star us on [GitHub](https://github.com/katanaml/sparrow)** if you find Sparrow OCR useful!
+⭐ **Star us on [GitHub](https://github.com/[organization]/sparrow)** if you find Sparrow OCR useful!

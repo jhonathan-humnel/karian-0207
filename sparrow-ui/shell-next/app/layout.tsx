@@ -46,15 +46,15 @@ export default function RootLayout({
             <div className="row">
               <span>Sparrow v{version}</span>
               <span className="footer-desktop">·</span>
-              <a href="mailto:abaranovskis@redsamuraiconsulting.com" className="footer-desktop">abaranovskis@redsamuraiconsulting.com</a>
-              <a href="mailto:abaranovskis@redsamuraiconsulting.com" className="footer-mobile">abaranovskis@redsamuraiconsulting.com</a>
+              <a href="mailto:contact@sparrow-project.org" className="footer-desktop">contact@sparrow-project.org</a>
+              <a href="mailto:contact@sparrow-project.org" className="footer-mobile">contact@sparrow-project.org</a>
               <span className="footer-desktop">·</span>
-              <a href="https://katanaml.io" target="_blank" rel="noopener" className="footer-desktop">Katana ML</a>
+              <span className="footer-desktop">Sparrow Project</span>
             </div>
             <div className="row">
-              <a href="https://katanaml.io" target="_blank" rel="noopener" className="footer-mobile">Katana ML</a>
+              <span className="footer-mobile">Sparrow Project</span>
               <span className="footer-desktop" style={{ marginLeft: "auto" }}>
-                <a href="https://github.com/katanaml/sparrow" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://github.com/[organization]/sparrow" target="_blank" rel="noopener">GitHub</a>
               </span>
             </div>
           </footer>

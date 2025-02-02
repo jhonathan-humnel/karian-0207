@@ -47,7 +47,7 @@ Added dashboard to Sparrow UI to visualize system performance
 
 ## Free tier and new vision backend models
 
-Sparrow is updated with new free tier functionality for https://sparrow.katanaml.io/. New vision backend models are integrated, such as Mistral Small 3.1 and Qwen 2.5 72B
+Sparrow is updated with new free tier functionality for https://sparrow-demo.example.com/. New vision backend models are integrated, such as Mistral Small 3.1 and Qwen 2.5 72B
 
 
 ## [v0.3.0] - 2025-03-09
@@ -63,7 +63,7 @@ Added Sparrow Agent functionality to orchestrate complex document processing tas
 
 Implemented image cropping, this is useful for form pages, to reduce overall image size. Add various UI improvements to Sparrow UI Shell, enabled better logging
 
-This release brings Sparrow deployment on local Mac Mini M4 Pro 64GB machine - https://sparrow.katanaml.io
+This release brings Sparrow deployment on local Mac Mini M4 Pro 64GB machine - https://sparrow-demo.example.com
 
 
 ## [v0.2.3] - 2024-12-16

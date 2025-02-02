@@ -245,7 +245,7 @@ if __name__ == "__main__":
     #     # "model_name": "mlx-community/DeepSeek-OCR-2-bf16",
     #     # "model_name": "mlx-community/dots.ocr-bf16",
     #     "model_name": "mlx-community/gemma-4-31b-it-8bit",
-    #     # "hf_space": "katanaml/sparrow-qwen2-vl-7b",
+    #     # "hf_space": "[organization]/sparrow-qwen2-vl-7b",
     #     # "hf_token": os.getenv('HF_TOKEN'),
     #     # Additional fields for local GPU inference
     #     # "device": "cuda", "model_path": "model.pth"

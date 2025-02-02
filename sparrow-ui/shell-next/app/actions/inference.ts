@@ -96,7 +96,7 @@ export async function run_inference(formData: FormData): Promise<InferenceResult
       }
       if (isPdf && pageCount > PDF_PAGE_LIMIT_WITH_KEY) {
         return {
-          error: `PDFs are limited to maximum ${PDF_PAGE_LIMIT_WITH_KEY} pages even with a valid Sparrow key. This document has ${pageCount} pages. For larger documents, please contact us at abaranovskis@redsamuraiconsulting.com.`,
+          error: `PDFs are limited to maximum ${PDF_PAGE_LIMIT_WITH_KEY} pages even with a valid Sparrow key. This document has ${pageCount} pages. For larger documents, please contact us at contact@sparrow-project.org.`,
         };
       }
     } else {
@@ -104,12 +104,12 @@ export async function run_inference(formData: FormData): Promise<InferenceResult
       const restrictedKey = await get_restricted_key(clientIp);
       if (!restrictedKey) {
         return {
-          error: "Rate limit exceeded or no available keys. Please obtain a Sparrow key by emailing abaranovskis@redsamuraiconsulting.com.",
+          error: "Rate limit exceeded or no available keys. Please obtain a Sparrow key by emailing contact@sparrow-project.org.",
         };
       }
       if (isPdf && pageCount > PDF_PAGE_LIMIT_FREE_TIER) {
         return {
-          error: `Free tier is limited to PDFs with maximum ${PDF_PAGE_LIMIT_FREE_TIER} pages. This document has ${pageCount} pages. For larger documents, please obtain a Sparrow key by emailing abaranovskis@redsamuraiconsulting.com.`,
+          error: `Free tier is limited to PDFs with maximum ${PDF_PAGE_LIMIT_FREE_TIER} pages. This document has ${pageCount} pages. For larger documents, please obtain a Sparrow key by emailing contact@sparrow-project.org.`,
         };
       }
       sparrowKey = restrictedKey;
@@ -196,7 +196,7 @@ export async function summarize_result(
     if (!sparrowKey || sparrowKey.trim() === "") {
       const restrictedKey = await get_restricted_key(clientIp);
       if (!restrictedKey) {
-        return { error: "Rate limit exceeded. Please obtain a Sparrow key by emailing abaranovskis@redsamuraiconsulting.com." };
+        return { error: "Rate limit exceeded. Please obtain a Sparrow key by emailing contact@sparrow-project.org." };
       }
       resolvedKey = restrictedKey;
     }

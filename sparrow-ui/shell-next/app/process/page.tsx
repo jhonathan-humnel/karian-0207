@@ -289,7 +289,7 @@ export default function ProcessPage() {
                   />
                   <div className="hint" style={{ marginTop: 6 }}>
                     Without a key, usage is limited to 30 calls per 6 hours and 3-page documents.{" "}
-                    <a href="mailto:abaranovskis@redsamuraiconsulting.com" style={{ color: "hsl(var(--foreground))", textDecoration: "underline", textUnderlineOffset: 2 }}>
+                    <a href="mailto:contact@sparrow-project.org" style={{ color: "hsl(var(--foreground))", textDecoration: "underline", textUnderlineOffset: 2 }}>
                       Contact us
                     </a>{" "}
                     for a key.

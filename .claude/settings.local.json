@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"C:\\\\Users\\\\My PC\\\\Documents\\\\Github\\\\sparrow\" log --oneline --format=\"%H %ad %s\" --date=short -20)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\My PC\\\\Documents\\\\Github\\\\sparrow\" -Recurse -File)",
+      "Bash(Measure-Object)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
