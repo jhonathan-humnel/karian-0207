@@ -5,7 +5,23 @@
       "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\My PC\\\\Documents\\\\Github\\\\sparrow\" -Recurse -File)",
       "Bash(Measure-Object)",
       "Bash(git add *)",
-      "Bash(git commit *)"
+      "Bash(git commit *)",
+      "Bash(python3 -)",
+      "Bash(ls /c/Python*)",
+      "Read(//c/Users/**)",
+      "Bash(python -c \"import sys; print\\(sys.version\\)\")",
+      "Bash(sed -i 's/^\\\\xEF\\\\xBB\\\\xBF//' /c/Windows/Temp/commit_dates.txt)",
+      "Bash(sed -i 's/\\\\r//' /c/Windows/Temp/commit_dates.txt)",
+      "Read(//c/Windows/Temp/**)",
+      "Bash(git filter-branch *)",
+      "Bash(git stash *)",
+      "Bash(echo \"orig refs exist: $?\")",
+      "Bash(git config *)",
+      "Bash(mkdir -p /c/sparrowtmp)",
+      "Bash(git rev-list *)",
+      "Read(//c/sparrowtmp/**)",
+      "Bash(git remote *)",
+      "Bash(git push *)"
     ]
   }
 }

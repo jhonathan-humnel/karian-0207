@@ -2,7 +2,7 @@
 
 ___
 
-Check main [README](https://github.com/[organization]/sparrow)
+Check main [README](https://github.com/jhonathan-humnel/karian-0207)
 
 ## Commercial usage
 
@@ -20,4 +20,4 @@ Sparrow Contributors
 
 ## License
 
-Licensed under the GPL 3.0. Copyright 2020-2025 Sparrow Project Contributors. [Copy of the license](https://github.com/[organization]/sparrow/blob/main/LICENSE).
+Licensed under the GPL 3.0. Copyright 2020-2025 Sparrow Project Contributors. [Copy of the license](https://github.com/jhonathan-humnel/karian-0207/blob/main/LICENSE).

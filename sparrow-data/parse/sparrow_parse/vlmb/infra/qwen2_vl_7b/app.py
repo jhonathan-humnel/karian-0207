@@ -8,7 +8,7 @@ import os
 
 # subprocess.run('pip install flash-attn --no-build-isolation', env={'FLASH_ATTENTION_SKIP_CUDA_BUILD': "TRUE"}, shell=True)
 
-DESCRIPTION = "[Sparrow Qwen2-VL-7B Backend](https://github.com/[organization]/sparrow)"
+DESCRIPTION = "[Sparrow Qwen2-VL-7B Backend](https://github.com/jhonathan-humnel/karian-0207)"
 
 
 def array_to_image_path(image_filepath, max_width=1250, max_height=1750):

@@ -4,7 +4,7 @@
 [![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
-A powerful Python library for parsing and extracting structured information from documents using Vision Language Models (VLMs). Part of the [Sparrow](https://github.com/[organization]/sparrow) ecosystem for intelligent document processing.
+A powerful Python library for parsing and extracting structured information from documents using Vision Language Models (VLMs). Part of the [Sparrow](https://github.com/jhonathan-humnel/karian-0207) ecosystem for intelligent document processing.
 
 ## ✨ Features
 
@@ -335,7 +335,7 @@ class InferenceFactory:
 
 ```bash
 # Clone repository
-git clone https://github.com/[organization]/sparrow.git
+git clone https://github.com/jhonathan-humnel/karian-0207.git
 cd sparrow/sparrow-data/parse
 
 # Create virtual environment
@@ -371,12 +371,12 @@ python -m pytest tests/
 
 ## 🤝 Contributing
 
-We welcome contributions! Please see our [Contributing Guidelines](https://github.com/[organization]/sparrow/blob/main/CONTRIBUTING.md) for details.
+We welcome contributions! Please see our [Contributing Guidelines](https://github.com/jhonathan-humnel/karian-0207/blob/main/CONTRIBUTING.md) for details.
 
 ## 📞 Support
 
-- 📖 [Documentation](https://github.com/[organization]/sparrow)
-- 🐛 [Issue Tracker](https://github.com/[organization]/sparrow/issues)
+- 📖 [Documentation](https://github.com/jhonathan-humnel/karian-0207)
+- 🐛 [Issue Tracker](https://github.com/jhonathan-humnel/karian-0207/issues)
 - 💼 [Professional Services](mailto:contact@sparrow-project.org)
 
 ## 📜 License
@@ -391,4 +391,4 @@ Licensed under the GPL 3.0. Copyright 2020-2025 Sparrow Project Contributors.
 
 ---
 
-⭐ **Star us on [GitHub](https://github.com/[organization]/sparrow)** if you find Sparrow Parse useful!
+⭐ **Star us on [GitHub](https://github.com/jhonathan-humnel/karian-0207)** if you find Sparrow Parse useful!

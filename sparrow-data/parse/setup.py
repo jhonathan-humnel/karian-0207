@@ -14,10 +14,10 @@ setup(
     description="Sparrow Parse is a Python package (part of Sparrow) for parsing and extracting information from documents.",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/[organization]/sparrow/tree/main/sparrow-data/parse",
+    url="https://github.com/jhonathan-humnel/karian-0207/tree/main/sparrow-data/parse",
     project_urls={
-        "Homepage": "https://github.com/[organization]/sparrow/tree/main/sparrow-data/parse",
-        "Repository": "https://github.com/[organization]/sparrow",
+        "Homepage": "https://github.com/jhonathan-humnel/karian-0207/tree/main/sparrow-data/parse",
+        "Repository": "https://github.com/jhonathan-humnel/karian-0207",
     },
     classifiers=[
         "Operating System :: OS Independent",

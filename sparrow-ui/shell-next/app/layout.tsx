@@ -54,7 +54,7 @@ export default function RootLayout({
             <div className="row">
               <span className="footer-mobile">Sparrow Project</span>
               <span className="footer-desktop" style={{ marginLeft: "auto" }}>
-                <a href="https://github.com/[organization]/sparrow" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://github.com/jhonathan-humnel/karian-0207" target="_blank" rel="noopener">GitHub</a>
               </span>
             </div>
           </footer>

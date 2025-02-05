@@ -1377,7 +1377,7 @@ with gr.Blocks() as demo:
             </div>
             <div style="text-align: center; margin-top: 1rem;">
                 <span style="font-size: 13px; color: #6b7280;">
-                    Visit <a href="https://github.com/[organization]/sparrow" target="_blank" style="color: #2c5282; text-decoration: none; font-weight: 600;">Sparrow</a> GitHub &nbsp; Version {version}
+                    Visit <a href="https://github.com/jhonathan-humnel/karian-0207" target="_blank" style="color: #2c5282; text-decoration: none; font-weight: 600;">Sparrow</a> GitHub &nbsp; Version {version}
                 </span>
             </div>
         </div>

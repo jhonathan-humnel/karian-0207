@@ -19,7 +19,7 @@ Time to retrieve answer: 16.426633964991197
 \"seller_taxid\":\"str\", \"seller_iban\":\"str\", \"client_name\":\"str\", \"client_address\":\"str\",
 \"client_taxid\":\"str\", \"invoice_items\":[{\"description\":\"str\", \"quantity\":\"float\", \"net_price\":\"float\",
 \"net_worth\":\"float\", \"vat\":\"str\", \"gross_worth\":\"float\"}], \"invoice_summary\":[{\"net_worth\":\"float\", \"vat\":\"float\", \"gross_worth\":\"float\"}]}"
---pipeline "sparrow-parse" --debug --options huggingface --options [organization]/sparrow-qwen2-vl-7b --file-path "/path/to/sparrow/sparrow-ml/llm/data/invoice_1.jpg"
+--pipeline "sparrow-parse" --debug --options huggingface --options your-hf-space/sparrow-qwen2-vl-7b --file-path "/path/to/sparrow/sparrow-ml/llm/data/invoice_1.jpg"
 
 
 {
@@ -83,7 +83,7 @@ Time to retrieve answer: 47.84319644900097
 
 
 ./sparrow.sh "[{\"instrument_name\":\"str\", \"valuation\":\"int\"}]" --pipeline "sparrow-parse" --debug --options huggingface
---options [organization]/sparrow-qwen2-vl-7b --file-path "/path/to/sparrow/sparrow-ml/llm/data/bonds_table.png"
+--options your-hf-space/sparrow-qwen2-vl-7b --file-path "/path/to/sparrow/sparrow-ml/llm/data/bonds_table.png"
 
 
 [

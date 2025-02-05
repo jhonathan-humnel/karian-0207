@@ -135,7 +135,7 @@ export default function FeedbackPage() {
                     </p>
                     <p style={{ margin: 0, fontSize: 13.5, color: "hsl(var(--muted-foreground))", lineHeight: 1.6 }}>
                       For bug reports with reproduction steps,{" "}
-                      <a href="https://github.com/[organization]/sparrow/issues" target="_blank" rel="noopener"
+                      <a href="https://github.com/jhonathan-humnel/karian-0207/issues" target="_blank" rel="noopener"
                         style={{ color: "hsl(var(--foreground))", textDecoration: "underline", textUnderlineOffset: 2 }}>
                         open a GitHub issue
                       </a>{" "}— it gives the full context needed to fix things fast.

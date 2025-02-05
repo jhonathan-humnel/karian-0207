@@ -1,15 +1,15 @@
 # Sparrow
 
-[![PyPI - Python](https://img.shields.io/badge/python-v3.12+-blue.svg)](https://github.com/[organization]/sparrow)
-[![GitHub Stars](https://img.shields.io/github/stars/[organization]/sparrow.svg)](https://github.com/[organization]/sparrow/stargazers)
-[![GitHub Issues](https://img.shields.io/github/issues/[organization]/sparrow.svg)](https://github.com/[organization]/sparrow/issues)
-[![Current Version](https://img.shields.io/badge/version-0.6.0-green.svg)](https://github.com/[organization]/sparrow)
+[![PyPI - Python](https://img.shields.io/badge/python-v3.12+-blue.svg)](https://github.com/jhonathan-humnel/ai-doc-forge)
+[![GitHub Stars](https://img.shields.io/github/stars/jhonathan-humnel/ai-doc-forge.svg)](https://github.com/jhonathan-humnel/ai-doc-forge/stargazers)
+[![GitHub Issues](https://img.shields.io/github/issues/jhonathan-humnel/ai-doc-forge.svg)](https://github.com/jhonathan-humnel/ai-doc-forge/issues)
+[![Current Version](https://img.shields.io/badge/version-0.6.0-green.svg)](https://github.com/jhonathan-humnel/ai-doc-forge)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
 **Structured data extraction, instruction calling and agentic workflows with ML, LLM and Vision LLM**
 
 <p align="center">
-  <img width="300" height="300" src="https://github.com/[organization]/sparrow/blob/main/sparrow-ui/assets/sparrow_logo_5.png">
+  <img width="300" height="300" src="https://raw.githubusercontent.com/jhonathan-humnel/ai-doc-forge/main/sparrow-ui/assets/sparrow_logo_5.png">
 </p>
 
 ---
@@ -24,7 +24,7 @@ The platform is designed around three core capabilities:
 - **Instruction Processing**: Beyond document extraction — text processing, validation, and decision-making via the instruction inference API.
 - **Agent Framework**: Orchestrate multi-step workflows with custom agents, visual monitoring via Prefect, and robust error handling.
 
-![Sparrow UI](https://github.com/[organization]/sparrow/blob/main/sparrow-ui/assets/sparrow_ui.png)
+![Sparrow UI](https://raw.githubusercontent.com/jhonathan-humnel/ai-doc-forge/main/sparrow-ui/assets/sparrow_ui.png)
 
 ---
 
@@ -63,17 +63,17 @@ The platform is designed around three core capabilities:
 
 ## Architecture
 
-![Sparrow Architecture](https://github.com/[organization]/sparrow/blob/main/sparrow-ui/assets/sparrow_architecture.jpeg)
+![Sparrow Architecture](https://raw.githubusercontent.com/jhonathan-humnel/ai-doc-forge/main/sparrow-ui/assets/sparrow_architecture.jpeg)
 
 ### Core Components
 
 | Component | Purpose | Typical Use |
 |-----------|---------|-------------|
-| **[Sparrow ML LLM](https://github.com/[organization]/sparrow/tree/main/sparrow-ml/llm)** | Main API engine | Document processing pipelines |
-| **[Sparrow Parse](https://github.com/[organization]/sparrow/tree/main/sparrow-data/parse)** | Vision LLM library | Structured JSON extraction |
-| **[Sparrow Agents](https://github.com/[organization]/sparrow/tree/main/sparrow-ml/agents)** | Workflow orchestration | Complex multi-step processing |
-| **[Sparrow OCR](https://github.com/[organization]/sparrow/tree/main/sparrow-data/ocr)** | Text recognition | OCR preprocessing |
-| **[Sparrow UI](https://github.com/[organization]/sparrow/tree/main/sparrow-ui/)** | Web interface | Interactive document processing |
+| **[Sparrow ML LLM](https://github.com/jhonathan-humnel/ai-doc-forge/tree/main/sparrow-ml/llm)** | Main API engine | Document processing pipelines |
+| **[Sparrow Parse](https://github.com/jhonathan-humnel/ai-doc-forge/tree/main/sparrow-data/parse)** | Vision LLM library | Structured JSON extraction |
+| **[Sparrow Agents](https://github.com/jhonathan-humnel/ai-doc-forge/tree/main/sparrow-ml/agents)** | Workflow orchestration | Complex multi-step processing |
+| **[Sparrow OCR](https://github.com/jhonathan-humnel/ai-doc-forge/tree/main/sparrow-data/ocr)** | Text recognition | OCR preprocessing |
+| **[Sparrow UI](https://github.com/jhonathan-humnel/ai-doc-forge/tree/main/sparrow-ui/)** | Web interface | Interactive document processing |
 
 ---
 
@@ -98,7 +98,7 @@ source .env_sparrow_parse/bin/activate    # Linux/macOS
 # .env_sparrow_parse\Scripts\activate     # Windows
 
 # Clone the repository
-git clone https://github.com/[organization]/sparrow.git
+git clone https://github.com/jhonathan-humnel/ai-doc-forge.git
 cd sparrow/sparrow-ml/llm
 
 # Install dependencies
@@ -138,7 +138,7 @@ python api.py
 ## Installation
 
 ```bash
-git clone https://github.com/[organization]/sparrow.git
+git clone https://github.com/jhonathan-humnel/ai-doc-forge.git
 cd sparrow
 ```
 
@@ -183,7 +183,7 @@ python api.py --port 8002
 
 ### Bank Statement Processing
 
-![Bank Statement](https://github.com/[organization]/sparrow/blob/main/sparrow-ui/assets/bank_statement.png)
+![Bank Statement](https://raw.githubusercontent.com/jhonathan-humnel/ai-doc-forge/main/sparrow-ui/assets/bank_statement.png)
 
 ```bash
 ./sparrow.sh "*" \
@@ -223,7 +223,7 @@ python api.py --port 8002
 
 ### Financial Table Extraction
 
-![Bonds Table](https://github.com/[organization]/sparrow/blob/main/sparrow-ui/assets/bonds_table.png)
+![Bonds Table](https://raw.githubusercontent.com/jhonathan-humnel/ai-doc-forge/main/sparrow-ui/assets/bonds_table.png)
 
 ```bash
 ./sparrow.sh '[{"instrument_name":"str", "valuation":0}]' \
@@ -450,13 +450,13 @@ curl -X POST 'http://localhost:8002/api/v1/sparrow-llm/instruction-inference' \
 
 **Interactive Swagger docs:** `http://localhost:8002/api/v1/sparrow-llm/docs`
 
-![API Documentation](https://github.com/[organization]/sparrow/blob/main/sparrow-ui/assets/sparrow_api.png)
+![API Documentation](https://raw.githubusercontent.com/jhonathan-humnel/ai-doc-forge/main/sparrow-ui/assets/sparrow_api.png)
 
 ---
 
 ## Sparrow Agent
 
-![Sparrow Agents](https://github.com/[organization]/sparrow/blob/main/sparrow-ui/assets/sparrow_agent.png)
+![Sparrow Agents](https://raw.githubusercontent.com/jhonathan-humnel/ai-doc-forge/main/sparrow-ui/assets/sparrow_agent.png)
 
 The Agent component orchestrates complex document processing workflows with visual monitoring powered by Prefect.
 
@@ -637,7 +637,7 @@ with open('file.pdf', 'rb') as f:
 ### Getting Help
 
 1. Review this README and the component-level documentation
-2. Search [GitHub Issues](https://github.com/[organization]/sparrow/issues) for known issues
+2. Search [GitHub Issues](https://github.com/jhonathan-humnel/ai-doc-forge/issues) for known issues
 3. Open a new issue with logs, system information, and a minimal reproduction case
 4. For commercial support or licensing: [contact@sparrow-project.org](mailto:contact@sparrow-project.org)
 
@@ -645,7 +645,7 @@ with open('file.pdf', 'rb') as f:
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=[organization]/sparrow&type=Date)](https://star-history.com/#[organization]/sparrow&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=jhonathan-humnel/ai-doc-forge&type=Date)](https://star-history.com/#jhonathan-humnel/ai-doc-forge&Date)
 
 ---
 
@@ -665,5 +665,5 @@ Sparrow Project Contributors
 
 <p align="center">
   Star this repository on GitHub if Sparrow is useful for your projects.<br>
-  <a href="https://github.com/[organization]/sparrow">github.com/[organization]/sparrow</a>
+  <a href="https://github.com/jhonathan-humnel/ai-doc-forge">github.com/jhonathan-humnel/ai-doc-forge</a>
 </p>
