@@ -149,3 +149,15 @@ src/
 * Technical branding with embedded-system inspired UI
 * Strong project storytelling for engineering clients and teams
 * Professional showcase for firmware, hardware, FPGA, and Linux development
+
+
+## Contact
+
+For engineering collaborations, consulting, or product development inquiries:
+
+* Embedded Systems
+* Hardware & PCB Design
+* FPGA Development
+* Embedded Linux
+* IoT & Connected Devices
+* Product Bring-Up & Manufacturing Support
