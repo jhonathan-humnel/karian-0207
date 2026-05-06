@@ -57,3 +57,14 @@ The website is designed as a modern engineering-focused portfolio with a technic
 * U-Boot
 * Board bring-up
 * Linux system integration
+
+
+### Connectivity & IoT
+
+* BLE
+* Wi-Fi
+* Ethernet
+* LoRa
+* CAN Bus
+* USB
+* MQTT / Cloud integration
