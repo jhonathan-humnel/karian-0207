@@ -26,3 +26,14 @@ The website is designed as a modern engineering-focused portfolio with a technic
 * HAL / BSP driver development
 * Bootloader architecture
 * Low-power optimization
+
+
+### Hardware & PCB Design
+
+* Altium Designer
+* KiCad
+* Multi-layer PCB development
+* High-speed layout
+* Power electronics
+* EMI / EMC considerations
+* DFM / DFA workflows
