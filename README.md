@@ -47,3 +47,13 @@ The website is designed as a modern engineering-focused portfolio with a technic
 * AXI interfaces
 * Timing closure
 * Embedded FPGA integration
+
+
+### Embedded Linux
+
+* Yocto Project
+* Buildroot
+* Device tree configuration
+* U-Boot
+* Board bring-up
+* Linux system integration
