@@ -68,3 +68,13 @@ The website is designed as a modern engineering-focused portfolio with a technic
 * CAN Bus
 * USB
 * MQTT / Cloud integration
+
+
+## Featured Projects
+
+* High-Speed Vision Processing Carrier for Adaptive SoM Platform
+* Industrial Edge Compute Carrier Board
+* Compact x86 Compute Module Carrier Platform
+* Scalable EV Battery Management System
+* High-Precision Multi-Mode BLDC Motor Controller
+* Compact High-Power USB-C Power Input Module
