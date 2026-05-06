@@ -1,3 +1,16 @@
 # Alonso Fernandez Portfolio
 
 Personal portfolio website for Alonso Fernandez — Senior Embedded Systems Engineer specializing in embedded firmware, hardware & PCB design, FPGA systems, embedded Linux, and connected IoT platforms. The site showcases selected engineering projects, technical expertise, services, and industry experience across industrial, automotive, medical, and consumer electronics sectors. 
+
+## Overview
+
+This portfolio highlights end-to-end embedded product development experience covering:
+
+* Embedded firmware development (C/C++, RTOS, bare-metal)
+* Hardware & PCB design
+* FPGA & digital systems
+* Embedded Linux platforms
+* IoT & connected devices
+* Product bring-up and manufacturing support
+
+The website is designed as a modern engineering-focused portfolio with a technical aesthetic inspired by embedded systems tooling and firmware environments.
