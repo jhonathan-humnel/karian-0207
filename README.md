@@ -126,3 +126,17 @@ Build for production:
 ```bash
 npm run build
 ```
+
+
+## Project Structure
+
+```bash
+src/
+├── components/
+├── sections/
+├── data/
+├── assets/
+├── hooks/
+├── utils/
+└── pages/
+```
