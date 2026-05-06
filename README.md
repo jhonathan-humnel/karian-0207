@@ -161,3 +161,7 @@ For engineering collaborations, consulting, or product development inquiries:
 * Embedded Linux
 * IoT & Connected Devices
 * Product Bring-Up & Manufacturing Support
+
+---
+
+© 2026 Alonso Fernandez. All rights reserved.
