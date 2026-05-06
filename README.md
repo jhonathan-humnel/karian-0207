@@ -87,3 +87,15 @@ The website is designed as a modern engineering-focused portfolio with a technic
 * Automotive & EV
 * Consumer Electronics
 * Defense & Aerospace
+
+
+## Tech Stack
+
+Frontend and portfolio implementation may include:
+
+* React
+* TypeScript
+* Tailwind CSS
+* Vite / Next.js
+* Framer Motion
+* Lucide Icons
