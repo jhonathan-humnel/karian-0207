@@ -14,3 +14,15 @@ This portfolio highlights end-to-end embedded product development experience cov
 * Product bring-up and manufacturing support
 
 The website is designed as a modern engineering-focused portfolio with a technical aesthetic inspired by embedded systems tooling and firmware environments.
+
+## Featured Capabilities
+
+### Embedded Firmware
+
+* C / C++
+* FreeRTOS
+* Zephyr
+* Bare-metal systems
+* HAL / BSP driver development
+* Bootloader architecture
+* Low-power optimization
