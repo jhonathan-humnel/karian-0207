@@ -140,3 +140,12 @@ src/
 ├── utils/
 └── pages/
 ```
+
+
+## Design Goals
+
+* Clean engineering-oriented presentation
+* Fast and responsive user experience
+* Technical branding with embedded-system inspired UI
+* Strong project storytelling for engineering clients and teams
+* Professional showcase for firmware, hardware, FPGA, and Linux development
