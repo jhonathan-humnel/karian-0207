@@ -99,3 +99,30 @@ Frontend and portfolio implementation may include:
 * Vite / Next.js
 * Framer Motion
 * Lucide Icons
+
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/your-portfolio-repo.git
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
