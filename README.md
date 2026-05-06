@@ -78,3 +78,12 @@ The website is designed as a modern engineering-focused portfolio with a technic
 * Scalable EV Battery Management System
 * High-Precision Multi-Mode BLDC Motor Controller
 * Compact High-Power USB-C Power Input Module
+
+
+## Industry Experience
+
+* Industrial Manufacturing
+* Healthcare & Medical
+* Automotive & EV
+* Consumer Electronics
+* Defense & Aerospace
