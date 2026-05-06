@@ -37,3 +37,13 @@ The website is designed as a modern engineering-focused portfolio with a technic
 * Power electronics
 * EMI / EMC considerations
 * DFM / DFA workflows
+
+
+### FPGA & Digital Systems
+
+* Verilog
+* Vivado / Vitis
+* AMD/Xilinx platforms
+* AXI interfaces
+* Timing closure
+* Embedded FPGA integration
